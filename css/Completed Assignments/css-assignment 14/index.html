@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome CDN Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>CSS Assignment 14</title>
+  </head>
+  <body>
+    <!-- Header section of the page -->
+    <header>
+      <!-- Header logo -->
+      <div class="header-logo">
+        <span>CSS</span>
+        <i class="fa-brands fa-css3-alt"></i>
+      </div>
+
+      <!-- Header content -->
+      <div class="header-content">
+        <h1>CSS <span class="h1-span">Flexbox</span> Assignment</h1>
+        <p>
+          Use the CSS properties:
+          <span class="p-span"
+            >display: flex, justify-content, align-items, gap</span
+          >, and
+          <span class="p-span">flex-direction</span>
+        </p>
+      </div>
+    </header>
+
+    <!-- Main section of the page -->
+    <main>
+      <!-- Card 1 Container -->
+      <div class="cards card-1">
+        <div class="card-header">
+          <h4>1. Justify Content</h4>
+        </div>
+        <div class="card-1-sub-container">
+          <p>
+            Create a flex container with 4 boxes. Use
+            <span class="p1-span">justify-content: space-between.</span>
+          </p>
+
+          <!-- Small card container -->
+          <div class="small-card-container">
+            <div class="A">A</div>
+            <div class="B">B</div>
+            <div class="C">C</div>
+            <div class="D">D</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 Container -->
+      <div class="cards card-2">
+        <div class="card-header">
+          <h4>2. Align Items</h4>
+        </div>
+        <div class="card-2-sub-container">
+          <p>
+            Create a flex container with 4 boxes. Use
+            <span class="p1-span">align-items: center.</span>
+          </p>
+          <!-- Small card container -->
+          <div class="small-card-container two">
+            <div class="A">A</div>
+            <div class="B">B</div>
+            <div class="C">C</div>
+            <div class="D">D</div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 3 Container -->
+      <div class="cards card-2 three">
+        <div class="card-header">
+          <h4>3. Gap and Flex Direction</h4>
+        </div>
+        <div class="card-2-sub-container">
+          <p>
+            Create a flex container with 6 boxes. Use
+            <span class="p1-span">flex-direction: column and gap: 15px.</span>
+          </p>
+          <!-- Small card container -->
+          <div class="small-card-container small-card-container3">
+            <div class="A">One</div>
+            <div class="B">Two</div>
+            <div class="C">Three</div>
+            <div class="D">Four</div>
+            <div class="D">Five</div>
+            <div class="D">Six</div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Card 4 Container -->
+      <div class="cards card-2 three">
+        <div class="card-header">
+          <h4>4. Complete Layout</h4>
+        </div>
+        <div class="card-2-sub-container">
+          <p>
+            Create a responsive card layout using flexbox with:
+              <ul class="list-container">
+                <li>flex-direction: row</li>
+                <li>justify-content: center</li>
+                <li>align-items: center</li>
+                <li>gap: 20px</li>
+              </ul>
+            </span>
+          </p>
+          <!-- Small card container -->
+          <div class="small-card-container small-card-container4">
+            <div class="item-one">
+            <span class="icon-span"><i class="fa-solid fa-laptop"></i></span>
+              <p>Web Development</p>
+              <span>Build amazing websites</span>
+            </div>
+            <div class="item-one">
+              <span class="icon-span icon-two"><i class="fa-solid fa-palette"></i></span>
+              <p>Design</p>
+              <span>Create beautiful UI</span>
+            </div>
+
+            <div class="item-one">
+              <span class="icon-span icon-three"><i class="fa-solid fa-gear"></i></span>
+              <p>Programming</p>
+              <span>Write better code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

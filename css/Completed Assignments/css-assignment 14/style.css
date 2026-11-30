@@ -1,0 +1,269 @@
+:root {
+  --header-background: #0b253e;
+  --header-font-color: #fcd314;
+  --cards-header-background: #d8e8fdc9;
+  --card-1-background: #dfecfe;
+  --card-1-border: #0971fc;
+  --card-2-background: #eee6fd;
+  --card-2-border: #8b43ee;
+  --card-3-background: #eafeee;
+  --card-3-border: #3bb062;
+  --card-4-background: #fdedd3;
+  --card-4-border: #fb9830;
+  --card-A: #056efd;
+  --card-B: #2cab51;
+  --card-C: #8a2dde;
+  --card-D: #f27a12;
+  --card-5: #05b8c6;
+  --card-6: #f95eb4;
+  --logo-color: #0f88fd;
+  --card-background: #fcfdfde1;
+}
+
+/* Universal style */
+*,
+html {
+  padding: 0;
+  margin: 0;
+  font-size: 10px;
+  box-sizing: border-box;
+}
+
+/* Body style */
+body {
+  height: 100vh;
+  width: 100vw;
+  padding: 20px 150px 0px 150px;
+  font-family: sans-serif;
+}
+
+/* Header style */
+header {
+  height: 12%;
+  background-color: var(--header-background);
+  border-radius: 1.5rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding-left: 5rem;
+}
+
+.header-content h1,
+.h1-span {
+  font-size: 5rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.h1-span {
+  color: var(--header-font-color);
+}
+
+.header-content p,
+.p-span {
+  font-size: 2rem;
+}
+
+.p-span {
+  color: var(--header-font-color);
+}
+
+.header-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 3px solid #fff;
+  width: 20rem;
+}
+.header-logo i {
+  color: var(--logo-color);
+  font-size: 7rem;
+}
+
+.header-logo span {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+main {
+  padding-top: 2rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.card-1,
+.card-2 {
+  width: 49%;
+  height: 25rem;
+  background-color: var(--card-background);
+  border-radius: 1.4rem;
+  border: 1px solid silver;
+}
+
+.card-1 .card-header,
+.card-2 .card-header {
+  height: 5rem;
+  background-color: var(--cards-header-background);
+  border-top-left-radius: 1.4rem;
+  border-top-right-radius: 1.4rem;
+  display: flex;
+  align-items: center;
+  padding-left: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+h4 {
+  font-size: 3rem;
+}
+
+.card-1-sub-container,
+.card-2-sub-container {
+  padding: 2rem;
+}
+
+.card-1-sub-container p,
+.p1-span,
+.card-2-sub-container p,
+.p1-span {
+  font-size: 2rem;
+}
+
+.p1-span {
+  color: var(--header-font-color);
+  background-color: black;
+  padding: 4px 6px;
+  border-radius: 5px;
+}
+
+.small-card-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid var(--card-A);
+  padding: 10px;
+  margin-top: 25px;
+  border-radius: 20px;
+}
+
+.small-card-container > div {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+}
+
+.A {
+  background-color: var(--card-A);
+}
+
+.B {
+  background-color: var(--card-B);
+}
+
+.C {
+  background-color: var(--card-C);
+}
+
+.D {
+  background-color: var(--card-D);
+}
+
+.two {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.three {
+  margin-top: 10px;
+  height: 42rem;
+}
+
+.small-card-container3 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: var(--card-3-background);
+  border: 2px solid var(--card-3-border);
+}
+
+.small-card-container3 > div {
+  border-radius: 5px;
+  height: 3.6rem;
+  width: 40rem;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.list-container li {
+  align-self: self-start;
+  background-color: black;
+  color: var(--header-font-color);
+  padding: 5px;
+  font-size: 2rem;
+  border-radius: 5px;
+}
+.list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-left: 25px;
+  margin-top: 5px;
+}
+
+.list-container li::marker {
+  color: #056efd;
+  font-size: 2rem;
+}
+
+.small-card-container4 {
+  display: flex;
+  border: 2px solid var(--card-4-border);
+  background-color: var(--card-4-background);
+}
+.small-card-container4 > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  color: black;
+}
+
+.item-one{
+  width: 32%;
+}
+
+.item-one p {
+  font-size: 1.5rem;
+}
+
+.item-one span {
+  margin-top: 8px;
+  color: rgb(152, 152, 152);
+}
+
+.icon-span {
+  margin-bottom: 8px;
+  padding: 10px;
+  background-color: var(--card-A);
+  border-radius: 50%;
+}
+
+.icon-span i {
+  font-size: 2rem;
+  color: #fff;
+}
+
+.icon-two{
+  background-color: var(--card-C);
+}
+
+.icon-three{
+  background-color: var(--card-B);
+}
