@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Link States</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page">
+        <header class="hero">
+            <div class="chain">🔗</div>
+            <div class="divider"></div>
+            <div>
+                <h1>CSS <span>Link States</span></h1>
+                <p>Different states of a link and how they look</p>
+            </div>
+            <b class="code-mark">&lt;/&gt;</b>
+        </header>
+
+        <section class="layout">
+            <div class="states">
+                <article class="state link">
+                    <div class="icon">🔗</div>
+                    <div class="demo">
+                        <a href="https://example.com">Visit Our Website</a>
+                    </div>
+                    <i></i>
+                    <div class="desc">
+                        <b>:link</b>
+                        <p>Default link style for unvisited links.</p>
+                    </div>
+                </article>
+
+                <article class="state hover">
+                    <div class="icon">↖</div>
+                    <div class="demo">
+                        <a href="https://example.org">Visit Our Website</a>
+                    </div>
+                    <i></i>
+                    <div class="desc">
+                        <b>:hover</b>
+                        <p>When the mouse is over the link.</p>
+                    </div>
+                </article>
+
+                <article class="state focus">
+                    <div class="icon">⌨</div>
+                    <div class="demo">
+                        <a href="https://example.net">Visit Our Website</a>
+                    </div>
+                    <i></i>
+                    <div class="desc">
+                        <b>:focus</b>
+                        <p>When the link is focused (Tab).</p>
+                    </div>
+                </article>
+
+                <article class="state active">
+                    <div class="icon">☝</div>
+                    <div class="demo">
+                        <a href="#active">Visit Our Website</a>
+                    </div>
+                    <i></i>
+                    <div class="desc">
+                        <b>:active</b>
+                        <p>While the link is being clicked.</p>
+                    </div>
+                </article>
+
+                <article class="state visited">
+                    <div class="icon">✓</div>
+                    <div class="demo">
+                        <a href="https://www.wikipedia.org">Visit Our Website</a>
+                    </div>
+                    <i></i>
+                    <div class="desc">
+                        <b>:visited</b>
+                        <p>A link you have already visited.</p>
+                    </div>
+                </article>
+            </div>
+
+            <aside class="preview">
+                <header>
+                    <span>◉</span>
+                    Preview Area
+                </header>
+                <div class="preview-content">
+                    <img src="mountain.jpg" alt="Snowy mountains reflected in a lake">
+                    <p>Explore our website to learn more about web development, modern technologies, and much more!</p>
+                    <a class="button" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes">
+                        <span>›</span>
+                        Learn More
+                    </a>
+                </div>
+            </aside>
+        </section>
+
+        <section class="bottom">
+            <div class="code-box">
+                <h2><span>&lt;/&gt;</span> CSS Code (Example)</h2>
+                <pre><code><em>a:link</em>    { color: <strong>#0066cc</strong>; }
+                    <em class="purple">a:hover</em>   { color: <strong>#8a2be2</strong>; text-decoration: underline; }
+                    <em class="orange">a:focus</em>   { outline: 3px dashed <strong>#00bfff</strong>; }
+                    <em class="red">a:active</em>  { color: <strong>#ff0000</strong>; }
+                    <em class="violet">a:visited</em> { color: <strong>#800080</strong>; }</code></pre>
+            </div>
+
+            <aside class="tip">
+                <div class="bulb">💡</div>
+                <div>
+                    <h2>Key Takeaway</h2>
+                    <p>Link states help users understand the current state of a link and improve the overall user experience.</p>
+                </div>
+            </aside>
+        </section>
+    </main>
+</body>
+</html>
