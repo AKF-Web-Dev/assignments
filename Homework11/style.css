@@ -1,0 +1,71 @@
+*,html{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+.can{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    height: 80%;
+    flex-direction: column;
+    background-color: rgb(249, 232, 232);
+}
+.container{
+    text-align: center;
+    display: grid;
+    width: 90%;
+    height: 90%;
+    gap: 10px;
+    grid-template-columns: 300px repeat(2, 1fr);
+    grid-template-rows: 80px repeat(2, 1fr) 80px;
+}
+.child{
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.child:nth-child(1){
+    text-align: center;
+    grid-column: 1/5;
+    background-color: rgb(227, 158, 40);
+
+}
+.child:nth-child(2){
+    grid-row: 2/4;
+    background-color: rgb(224, 66, 13);
+    text-align: center;
+}
+.child:nth-child(3){
+    grid-column: 2/4;
+    background-color: rgb(219, 16, 16);
+    text-align: center;
+}
+.child:nth-child(4){
+    grid-column: 2/2;
+    background-color: rgb(205, 17, 183);
+    text-align: center;
+}
+.child:nth-child(5){
+    grid-column: 3/4;
+    background-color: rgb(205, 20, 165);
+    text-align: center;
+}
+
+.child:nth-child(6){
+    grid-column: 1/5;
+    background-color: rgb(208, 106, 11);
+    text-align: center;
+}
