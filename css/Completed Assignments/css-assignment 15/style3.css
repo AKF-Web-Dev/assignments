@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    gap: 10px;
+    min-height: 99vh;
+
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 100px 1fr auto;
+
+
+    grid-template-areas:
+        "title main main"
+        "menu main main"
+        "menu footer footer"
+    ;
+}
+
+.child:nth-child(1) {
+    grid-area: title;
+    background-color: #f44336;
+}
+
+.child:nth-child(2) {
+    grid-area: main;
+    background-color: #2196f3;
+}
+
+.child:nth-child(3) {
+    grid-area: menu;
+    background-color: #4caf50;
+}
+
+.child:nth-child(4) {
+    grid-area: footer;
+    background-color: #ff9800;
+}
+
