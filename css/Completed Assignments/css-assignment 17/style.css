@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+
+    background-color: #0e0d17;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 25px;
+
+    background: linear-gradient(135deg, #00d4d8, #4169e1, #d000ff);
+    /* box-shadow: 0 0 40px rgba(190, 0, 255, 0.35); */
+
+    animation: box 2s linear infinite;
+}
+
+@keyframes box{
+    0%{
+        transform:  translateY(0) rotate(0deg);
+    }
+
+    25%{
+        transform:  translateX(120px) rotate(90deg);
+    }
+
+    50%{
+        transform: translateY(120px) rotate(180deg);
+    }
+
+    75%{
+        transform: translateX(-120px) rotate(80deg);
+    }
+    
+    100%{
+        transform: translateY(120) rotate(180deg);
+    } 
+}  
