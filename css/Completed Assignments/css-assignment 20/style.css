@@ -87,11 +87,14 @@ a i {
   header {
     padding-bottom: 110px;
   }
+  header {
+    height: 250px;
+  }
 
   .cards {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
-    margin-top: -160px;
+    margin-top: -100px;
     padding: 0px 15px 15px 15px;
   }
 }
@@ -101,9 +104,12 @@ a i {
     font-size: 20px;
   }
 
+  header {
+    height: 200px;
+  }
   .cards {
     padding: 0px 15px 15px 15px;
     grid-template-columns: 1fr;
-    margin-top: -200px;
+    margin-top: -100px;
   }
 }
